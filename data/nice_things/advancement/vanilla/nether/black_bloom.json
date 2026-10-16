@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:nether/summon_wither",
+  "display": {
+    "icon": {
+      "id": "minecraft:wither_rose"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.nether.black_bloom.title",
+      "fallback": "Black Bloom"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.nether.black_bloom.description",
+      "fallback": "Obtain a Wither Rose"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "rose": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:wither_rose"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 25
+  }
+}

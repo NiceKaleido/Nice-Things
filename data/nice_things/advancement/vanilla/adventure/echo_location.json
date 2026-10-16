@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:adventure/avoid_vibration",
+  "display": {
+    "icon": {
+      "id": "minecraft:recovery_compass"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.adventure.echo_location.title",
+      "fallback": "Lost and Found"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.adventure.echo_location.description",
+      "fallback": "Obtain a Recovery Compass"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "compass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:recovery_compass"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 25
+  }
+}

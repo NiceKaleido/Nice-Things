@@ -1,0 +1,30 @@
+{
+  "parent": "minecraft:story/deflect_arrow",
+  "display": {
+    "icon": {
+      "id": "minecraft:shield"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.story.heraldry.title",
+      "fallback": "Heraldry"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.story.heraldry.description",
+      "fallback": "Decorate a Shield with a Banner"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "shield_decoration": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "minecraft:shield_decoration"
+      }
+    }
+  },
+  "rewards": {
+    "experience": 10
+  }
+}

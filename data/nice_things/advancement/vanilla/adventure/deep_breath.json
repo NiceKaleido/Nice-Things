@@ -1,0 +1,32 @@
+{
+  "parent": "nice_things:vanilla/adventure/sightseer_monument",
+  "display": {
+    "icon": {
+      "id": "minecraft:conduit"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.adventure.deep_breath.title",
+      "fallback": "Deep Breath"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.adventure.deep_breath.description",
+      "fallback": "Receive Conduit Power from an activated Conduit"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "conduit": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "minecraft:conduit_power": {}
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 25
+  }
+}

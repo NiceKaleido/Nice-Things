@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:adventure/read_power_of_chiseled_bookshelf",
+  "display": {
+    "icon": {
+      "id": "minecraft:oak_shelf"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.adventure.shelf_life.title",
+      "fallback": "Shelf Life"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.adventure.shelf_life.description",
+      "fallback": "Place a Shelf"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "shelf": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "#minecraft:wooden_shelves"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 10
+  }
+}

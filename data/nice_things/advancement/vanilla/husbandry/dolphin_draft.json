@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:husbandry/fishy_business",
+  "display": {
+    "icon": {
+      "id": "minecraft:heart_of_the_sea"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.husbandry.dolphin_draft.title",
+      "fallback": "Dolphin Draft"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.husbandry.dolphin_draft.description",
+      "fallback": "Swim alongside a Dolphin and receive Dolphin's Grace"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "grace": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "minecraft:dolphins_grace": {}
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 10
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "parent": "minecraft:nether/obtain_ancient_debris",
+  "display": {
+    "icon": {
+      "id": "minecraft:ancient_debris"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.nether.ancient_hoard.title",
+      "fallback": "Debris Hoarder"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.nether.ancient_hoard.description",
+      "fallback": "Carry a stack of 16 Ancient Debris"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "debris": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:ancient_debris",
+            "count": {
+              "min": 16
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 25
+  }
+}

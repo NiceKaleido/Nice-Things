@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:nether/fast_travel",
+  "display": {
+    "icon": {
+      "id": "minecraft:bedrock"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.nether.nether_roof.title",
+      "fallback": "Above It All"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.nether.nether_roof.description",
+      "fallback": "Stand on top of the Nether's bedrock ceiling"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "roof": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "dimension": "minecraft:the_nether",
+              "position": {
+                "y": {
+                  "min": 128.0
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 75
+  }
+}

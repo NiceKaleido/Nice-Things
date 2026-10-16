@@ -1,0 +1,64 @@
+{
+  "parent": "minecraft:husbandry/fishy_business",
+  "display": {
+    "icon": {
+      "id": "minecraft:nautilus_shell"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.husbandry.treasure_hunter.title",
+      "fallback": "Treasure Hunter"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.husbandry.treasure_hunter.description",
+      "fallback": "Fish up an Enchanted Book, Name Tag, Nautilus Shell, Saddle and Bow"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "enchanted_book": {
+      "trigger": "minecraft:fishing_rod_hooked",
+      "conditions": {
+        "item": {
+          "items": "minecraft:enchanted_book"
+        }
+      }
+    },
+    "name_tag": {
+      "trigger": "minecraft:fishing_rod_hooked",
+      "conditions": {
+        "item": {
+          "items": "minecraft:name_tag"
+        }
+      }
+    },
+    "nautilus_shell": {
+      "trigger": "minecraft:fishing_rod_hooked",
+      "conditions": {
+        "item": {
+          "items": "minecraft:nautilus_shell"
+        }
+      }
+    },
+    "saddle": {
+      "trigger": "minecraft:fishing_rod_hooked",
+      "conditions": {
+        "item": {
+          "items": "minecraft:saddle"
+        }
+      }
+    },
+    "bow": {
+      "trigger": "minecraft:fishing_rod_hooked",
+      "conditions": {
+        "item": {
+          "items": "minecraft:bow"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 25
+  }
+}

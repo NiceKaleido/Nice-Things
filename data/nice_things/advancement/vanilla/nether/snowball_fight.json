@@ -1,0 +1,41 @@
+{
+  "parent": "minecraft:nether/obtain_blaze_rod",
+  "display": {
+    "icon": {
+      "id": "minecraft:snowball"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.nether.snowball_fight.title",
+      "fallback": "Snowball's Chance"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.nether.snowball_fight.description",
+      "fallback": "Kill a Blaze with a Snowball"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "blaze": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:blaze"
+          }
+        },
+        "killing_blow": {
+          "direct_entity": {
+            "minecraft:entity_type": "minecraft:snowball"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 25
+  }
+}

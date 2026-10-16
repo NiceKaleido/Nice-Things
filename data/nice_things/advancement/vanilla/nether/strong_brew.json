@@ -1,0 +1,39 @@
+{
+  "parent": "nice_things:vanilla/nether/mad_scientist",
+  "display": {
+    "icon": {
+      "id": "minecraft:blaze_powder"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.nether.strong_brew.title",
+      "fallback": "Liquid Courage"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.nether.strong_brew.description",
+      "fallback": "Brew a Potion of Strength II"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "potion": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:potion",
+            "predicates": {
+              "minecraft:potion_contents": {
+                "potions": "minecraft:strong_strength"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 10
+  }
+}

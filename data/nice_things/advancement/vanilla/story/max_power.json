@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:story/enchant_item",
+  "display": {
+    "icon": {
+      "id": "minecraft:lapis_lazuli"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.story.max_power.title",
+      "fallback": "Maxed Out"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.story.max_power.description",
+      "fallback": "Enchant an item using the strongest option of an Enchanting Table"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "enchanted": {
+      "trigger": "minecraft:enchanted_item",
+      "conditions": {
+        "levels": {
+          "min": 3
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 25
+  }
+}

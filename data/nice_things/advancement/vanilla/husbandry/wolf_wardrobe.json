@@ -1,0 +1,45 @@
+{
+  "parent": "minecraft:husbandry/repair_wolf_armor",
+  "display": {
+    "icon": {
+      "id": "minecraft:wolf_armor"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.husbandry.wolf_wardrobe.title",
+      "fallback": "Wolf Wardrobe"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.husbandry.wolf_wardrobe.description",
+      "fallback": "Dye a set of Wolf Armor and fit it on a Wolf"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "dye": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "minecraft:wolf_armor_dyed"
+      }
+    },
+    "equip": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:wolf_armor"
+        },
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:wolf"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 10
+  }
+}

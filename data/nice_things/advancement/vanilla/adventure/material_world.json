@@ -1,0 +1,189 @@
+{
+  "parent": "minecraft:adventure/trim_with_all_exclusive_armor_patterns",
+  "display": {
+    "icon": {
+      "id": "minecraft:amethyst_shard"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.adventure.material_world.title",
+      "fallback": "Material World"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.adventure.material_world.description",
+      "fallback": "Own armor trimmed with every trim material"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "amethyst": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:trimmable_armor",
+            "predicates": {
+              "minecraft:trim": {
+                "material": "minecraft:amethyst"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "copper": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:trimmable_armor",
+            "predicates": {
+              "minecraft:trim": {
+                "material": "minecraft:copper"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "diamond": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:trimmable_armor",
+            "predicates": {
+              "minecraft:trim": {
+                "material": "minecraft:diamond"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "emerald": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:trimmable_armor",
+            "predicates": {
+              "minecraft:trim": {
+                "material": "minecraft:emerald"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "gold": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:trimmable_armor",
+            "predicates": {
+              "minecraft:trim": {
+                "material": "minecraft:gold"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "iron": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:trimmable_armor",
+            "predicates": {
+              "minecraft:trim": {
+                "material": "minecraft:iron"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "lapis": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:trimmable_armor",
+            "predicates": {
+              "minecraft:trim": {
+                "material": "minecraft:lapis"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "netherite": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:trimmable_armor",
+            "predicates": {
+              "minecraft:trim": {
+                "material": "minecraft:netherite"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "quartz": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:trimmable_armor",
+            "predicates": {
+              "minecraft:trim": {
+                "material": "minecraft:quartz"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "redstone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:trimmable_armor",
+            "predicates": {
+              "minecraft:trim": {
+                "material": "minecraft:redstone"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "resin": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:trimmable_armor",
+            "predicates": {
+              "minecraft:trim": {
+                "material": "minecraft:resin"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 75
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "parent": "minecraft:adventure/spear_many_mobs",
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_spear"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.adventure.spear_collection.title",
+      "fallback": "Point Taken"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.adventure.spear_collection.description",
+      "fallback": "Obtain a Spear of every material"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "wooden_spear": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:wooden_spear"
+          }
+        ]
+      }
+    },
+    "stone_spear": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:stone_spear"
+          }
+        ]
+      }
+    },
+    "copper_spear": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:copper_spear"
+          }
+        ]
+      }
+    },
+    "iron_spear": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:iron_spear"
+          }
+        ]
+      }
+    },
+    "golden_spear": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:golden_spear"
+          }
+        ]
+      }
+    },
+    "diamond_spear": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:diamond_spear"
+          }
+        ]
+      }
+    },
+    "netherite_spear": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:netherite_spear"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 25
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "parent": "minecraft:end/elytra",
+  "display": {
+    "icon": {
+      "id": "minecraft:elytra"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.end.skywriter.title",
+      "fallback": "Skywriter"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.end.skywriter.description",
+      "fallback": "Glide with an Elytra at Y 300 or higher"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "fly": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:flags": {
+              "is_fall_flying": true
+            },
+            "minecraft:location": {
+              "position": {
+                "y": {
+                  "min": 300.0
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 25
+  }
+}

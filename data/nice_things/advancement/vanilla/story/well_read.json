@@ -1,0 +1,43 @@
+{
+  "parent": "nice_things:vanilla/story/max_power",
+  "display": {
+    "icon": {
+      "id": "minecraft:enchanted_book"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.story.well_read.title",
+      "fallback": "Well Read"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.story.well_read.description",
+      "fallback": "Obtain an Enchanted Book with a level V enchantment"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "book": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:enchanted_book",
+            "predicates": {
+              "minecraft:stored_enchantments": [
+                {
+                  "levels": {
+                    "min": 5
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 25
+  }
+}

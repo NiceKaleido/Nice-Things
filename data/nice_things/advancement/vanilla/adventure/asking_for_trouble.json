@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:adventure/voluntary_exile",
+  "display": {
+    "icon": {
+      "id": "minecraft:ominous_bottle"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.adventure.asking_for_trouble.title",
+      "fallback": "Asking for Trouble"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.adventure.asking_for_trouble.description",
+      "fallback": "Drink an Ominous Bottle"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "drink": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:ominous_bottle"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 10
+  }
+}

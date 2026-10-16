@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:end/find_end_city",
+  "display": {
+    "icon": {
+      "id": "minecraft:dragon_head"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.end.dragon_trophy.title",
+      "fallback": "Trophy Room"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.end.dragon_trophy.description",
+      "fallback": "Obtain a Dragon Head"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "head": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:dragon_head"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 25
+  }
+}

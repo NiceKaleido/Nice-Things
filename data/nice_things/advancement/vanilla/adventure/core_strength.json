@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:adventure/revaulting",
+  "display": {
+    "icon": {
+      "id": "minecraft:heavy_core"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.adventure.core_strength.title",
+      "fallback": "Core Strength"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.adventure.core_strength.description",
+      "fallback": "Obtain a Heavy Core from an Ominous Vault"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "heavy_core": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:heavy_core"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 25
+  }
+}

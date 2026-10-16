@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:husbandry/axolotl_in_a_bucket",
+  "display": {
+    "icon": {
+      "id": "minecraft:axolotl_bucket"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.husbandry.feeling_blue.title",
+      "fallback": "Feeling Blue"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.husbandry.feeling_blue.description",
+      "fallback": "Catch a rare blue Axolotl in a Bucket"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "bucket": {
+      "trigger": "minecraft:filled_bucket",
+      "conditions": {
+        "item": {
+          "items": "minecraft:axolotl_bucket",
+          "components": {
+            "minecraft:axolotl/variant": "blue"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 75
+  }
+}

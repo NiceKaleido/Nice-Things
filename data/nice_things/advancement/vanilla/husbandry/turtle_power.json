@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:husbandry/breed_an_animal",
+  "display": {
+    "icon": {
+      "id": "minecraft:turtle_helmet"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.husbandry.turtle_power.title",
+      "fallback": "Shell Game"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.husbandry.turtle_power.description",
+      "fallback": "Craft a Turtle Shell"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "helmet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:turtle_helmet"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 10
+  }
+}

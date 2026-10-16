@@ -1,0 +1,43 @@
+{
+  "parent": "minecraft:adventure/spyglass_at_parrot",
+  "display": {
+    "icon": {
+      "id": "minecraft:ender_pearl"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.adventure.wandering_eye.title",
+      "fallback": "Peeping Tom"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.adventure.wandering_eye.description",
+      "fallback": "Look at an Enderman through a Spyglass... and hope it doesn't notice"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "spyglass": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:spyglass"
+        },
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:enderman"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 10
+  }
+}

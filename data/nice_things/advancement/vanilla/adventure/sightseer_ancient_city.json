@@ -1,0 +1,38 @@
+{
+  "parent": "nice_things:vanilla/adventure/echo_location",
+  "display": {
+    "icon": {
+      "id": "minecraft:echo_shard"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.adventure.sightseer_ancient_city.title",
+      "fallback": "Lost Civilization"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.adventure.sightseer_ancient_city.description",
+      "fallback": "Enter an Ancient City"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "city": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "minecraft:ancient_city"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 10
+  }
+}

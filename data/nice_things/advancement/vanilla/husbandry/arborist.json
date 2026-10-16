@@ -1,0 +1,132 @@
+{
+  "parent": "minecraft:husbandry/plant_seed",
+  "display": {
+    "icon": {
+      "id": "minecraft:oak_sapling"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.husbandry.arborist.title",
+      "fallback": "Arborist"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.husbandry.arborist.description",
+      "fallback": "Plant every kind of sapling, propagule and azalea"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "oak_sapling": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "minecraft:oak_sapling"
+        }
+      }
+    },
+    "spruce_sapling": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "minecraft:spruce_sapling"
+        }
+      }
+    },
+    "birch_sapling": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "minecraft:birch_sapling"
+        }
+      }
+    },
+    "jungle_sapling": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "minecraft:jungle_sapling"
+        }
+      }
+    },
+    "acacia_sapling": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "minecraft:acacia_sapling"
+        }
+      }
+    },
+    "dark_oak_sapling": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "minecraft:dark_oak_sapling"
+        }
+      }
+    },
+    "pale_oak_sapling": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "minecraft:pale_oak_sapling"
+        }
+      }
+    },
+    "cherry_sapling": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "minecraft:cherry_sapling"
+        }
+      }
+    },
+    "poplar_sapling": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "minecraft:poplar_sapling"
+        }
+      }
+    },
+    "mangrove_propagule": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "minecraft:mangrove_propagule"
+        }
+      }
+    },
+    "azalea": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "minecraft:azalea"
+        }
+      }
+    },
+    "flowering_azalea": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_block",
+          "blocks": "minecraft:flowering_azalea"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 25
+  }
+}

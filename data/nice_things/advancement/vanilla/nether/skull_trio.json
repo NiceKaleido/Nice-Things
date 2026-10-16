@@ -1,0 +1,37 @@
+{
+  "parent": "minecraft:nether/get_wither_skull",
+  "display": {
+    "icon": {
+      "id": "minecraft:wither_skeleton_skull"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.nether.skull_trio.title",
+      "fallback": "Three's a Crowd"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.nether.skull_trio.description",
+      "fallback": "Carry three Wither Skeleton Skulls at once"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "skulls": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:wither_skeleton_skull",
+            "count": {
+              "min": 3
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 25
+  }
+}

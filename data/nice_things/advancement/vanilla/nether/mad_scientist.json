@@ -1,0 +1,54 @@
+{
+  "parent": "minecraft:nether/brew_potion",
+  "display": {
+    "icon": {
+      "id": "minecraft:lingering_potion"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.nether.mad_scientist.title",
+      "fallback": "Mad Scientist"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.nether.mad_scientist.description",
+      "fallback": "Obtain a Splash Potion, a Lingering Potion and a Tipped Arrow"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "splash_potion": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:splash_potion"
+          }
+        ]
+      }
+    },
+    "lingering_potion": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:lingering_potion"
+          }
+        ]
+      }
+    },
+    "tipped_arrow": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:tipped_arrow"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 10
+  }
+}

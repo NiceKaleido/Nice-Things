@@ -1,0 +1,37 @@
+{
+  "parent": "minecraft:story/follow_ender_eye",
+  "display": {
+    "icon": {
+      "id": "minecraft:ender_eye"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.story.full_frame.title",
+      "fallback": "Full Frame"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.story.full_frame.description",
+      "fallback": "Carry a stack of 12 Eyes of Ender, enough to fill a whole portal"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "eyes": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:ender_eye",
+            "count": {
+              "min": 12
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 10
+  }
+}

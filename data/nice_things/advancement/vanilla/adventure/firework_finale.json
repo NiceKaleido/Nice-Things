@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:adventure/two_birds_one_arrow",
+  "display": {
+    "icon": {
+      "id": "minecraft:firework_rocket"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.adventure.firework_finale.title",
+      "fallback": "Grand Finale"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.adventure.firework_finale.description",
+      "fallback": "Kill a mob with a Firework Rocket"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "killing_blow": {
+          "direct_entity": {
+            "minecraft:entity_type": "minecraft:firework_rocket"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 25
+  }
+}

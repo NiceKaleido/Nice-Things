@@ -1,0 +1,41 @@
+{
+  "parent": "minecraft:nether/ride_strider_in_overworld_lava",
+  "display": {
+    "icon": {
+      "id": "minecraft:magma_cream"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.nether.fire_proof.title",
+      "fallback": "Fireproof"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.nether.fire_proof.description",
+      "fallback": "Explore the Nether under the effect of Fire Resistance"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "nether": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:effects": {
+              "minecraft:fire_resistance": {}
+            },
+            "minecraft:location": {
+              "dimension": "minecraft:the_nether"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 10
+  }
+}

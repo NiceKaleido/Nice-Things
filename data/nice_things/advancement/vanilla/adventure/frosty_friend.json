@@ -1,0 +1,36 @@
+{
+  "parent": "minecraft:adventure/summon_iron_golem",
+  "display": {
+    "icon": {
+      "id": "minecraft:carved_pumpkin"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.adventure.frosty_friend.title",
+      "fallback": "Frosty Friend"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.adventure.frosty_friend.description",
+      "fallback": "Build a Snow Golem"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "snow_golem": {
+      "trigger": "minecraft:summoned_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:snow_golem"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 10
+  }
+}

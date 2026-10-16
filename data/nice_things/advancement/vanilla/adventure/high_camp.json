@@ -1,0 +1,45 @@
+{
+  "parent": "minecraft:adventure/sleep_in_bed",
+  "display": {
+    "icon": {
+      "id": "minecraft:straw_bed"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.adventure.high_camp.title",
+      "fallback": "High Camp"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.adventure.high_camp.description",
+      "fallback": "Sleep in a Straw Bed at Y 200 or higher"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "sleep": {
+      "trigger": "minecraft:slept_in_bed",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "block": {
+                "blocks": "minecraft:straw_bed"
+              },
+              "position": {
+                "y": {
+                  "min": 200.0
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 10
+  }
+}

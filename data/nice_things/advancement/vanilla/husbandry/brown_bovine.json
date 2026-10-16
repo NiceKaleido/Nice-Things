@@ -1,0 +1,42 @@
+{
+  "parent": "minecraft:husbandry/breed_an_animal",
+  "display": {
+    "icon": {
+      "id": "minecraft:brown_mushroom"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.husbandry.brown_bovine.title",
+      "fallback": "Brown Bovine"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.husbandry.brown_bovine.description",
+      "fallback": "Milk a brown Mooshroom with a Bowl"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "bowl": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:bowl"
+        },
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:mooshroom",
+            "minecraft:components": {
+              "minecraft:mooshroom/variant": "brown"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 25
+  }
+}

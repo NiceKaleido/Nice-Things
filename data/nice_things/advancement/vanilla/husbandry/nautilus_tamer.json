@@ -1,0 +1,57 @@
+{
+  "parent": "minecraft:husbandry/tame_an_animal",
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_nautilus_armor"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.husbandry.nautilus_tamer.title",
+      "fallback": "Shell Shocked"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.husbandry.nautilus_tamer.description",
+      "fallback": "Tame a Nautilus and give it armor"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "tame": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:nautilus"
+          }
+        }
+      }
+    },
+    "armor": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:copper_nautilus_armor",
+            "minecraft:iron_nautilus_armor",
+            "minecraft:golden_nautilus_armor",
+            "minecraft:diamond_nautilus_armor",
+            "minecraft:netherite_nautilus_armor"
+          ]
+        },
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:nautilus"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 10
+  }
+}

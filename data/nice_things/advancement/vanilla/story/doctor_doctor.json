@@ -1,0 +1,52 @@
+{
+  "parent": "minecraft:story/cure_zombie_villager",
+  "display": {
+    "icon": {
+      "id": "minecraft:golden_apple"
+    },
+    "title": {
+      "translate": "advancement.nice_things.vanilla.story.doctor_doctor.title",
+      "fallback": "Second Opinion"
+    },
+    "description": {
+      "translate": "advancement.nice_things.vanilla.story.doctor_doctor.description",
+      "fallback": "Carry both a Golden Apple and a Splash Potion of Weakness, ready for the next patient"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "golden_apple": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:golden_apple"
+          }
+        ]
+      }
+    },
+    "weakness": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:splash_potion",
+            "predicates": {
+              "minecraft:potion_contents": {
+                "potions": [
+                  "minecraft:weakness",
+                  "minecraft:long_weakness"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 10
+  }
+}
