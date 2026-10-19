@@ -10,7 +10,7 @@
     },
     "description": {
       "translate": "advancement.nice_things.vanilla.nether.supercharged.description",
-      "fallback": "Receive Haste II from a Beacon"
+      "fallback": "Have the Haste II effect"
     },
     "frame": "goal",
     "show_toast": true,
