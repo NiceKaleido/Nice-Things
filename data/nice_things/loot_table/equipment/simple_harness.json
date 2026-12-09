@@ -12,6 +12,8 @@
               "type": "minecraft:set_components",
               "components": {
                 "minecraft:equippable": {
+                  "equip_sound": "minecraft:item.armor.equip_generic",
+                  "shearing_sound": "minecraft:item.shears.snip",
                   "slot": "body",
                   "asset_id": "nice_things:simple_harness",
                   "allowed_entities": "minecraft:happy_ghast",

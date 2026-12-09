@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:chiseled_packed_ice",
+  "result": {
+    "id": "minecraft:player_head",
+    "count": 4,
+    "components": {
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDk0OWI0M2IyOTY1NWYzYWM2ZWUwYWVmNTBjNzk1YjAzNDdjMmYzNDQ5M2M5NjIwNmFlMDcwN2IxMjdkOWM1NyJ9fX0="
+          }
+        ]
+      },
+      "minecraft:item_name": {
+        "translate": "block.minecraft.chiseled_packed_ice"
+      },
+      "minecraft:rarity": "common"
+    }
+  }
+}

@@ -1,5 +1,6 @@
-# Minecraft Version(s): 26.3
+# Minecraft Version(s): 26.4
 ## Changes:
-- Removed the Suspicious Sand and Suspicious Gravel recipes (over 3,000) due to not working properly and performance impact being to high
+- Updated to Minecraft 26.4
+- Added mini blocks for Polished Calcite, Polished Calcite Bricks, Calcite Pillar, Packed Ice Bricks and Chiseled Packed Ice (Stonecutter)
 
 ## Fixes:
